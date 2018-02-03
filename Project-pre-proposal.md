@@ -18,3 +18,14 @@ Shaik,Sasleen Reza, class id :35
 •	Objective: Enhancing the image view
 •	System features: Image rotation and Zooming till some extent
 
+Project Report:
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Pre-Proposal/Documentation/zenhub_board.PNG)
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Pre-Proposal/Documentation/increment_1.PNG)
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Pre-Proposal/Documentation/increment_2.PNG)
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Pre-Proposal/Documentation/increment_3.PNG)
+
+ 
