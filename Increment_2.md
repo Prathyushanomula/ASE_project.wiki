@@ -84,4 +84,6 @@ Use cases:
 
 We implemented AR in Unity integrated with Vuforia. We created a marker-based image so that when ever the image stored in database is displayed, a 3-D image is popped up.
 
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/unity6.PNG)
+
 
