@@ -51,3 +51,10 @@ Increment 2:
 Project Timelines:
 
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/inc2-1.PNG)
+
+### Increment 2 Report:
+
+Created an android app that recognizes the basic images and gives out the details about the image. We have implemented this as a part of phase II because image recognition and text recognition is a part of the project.
+We have used Google Tensor Flow object detection API.
+We have also tried implementing AR in unity integrated with vuforia. We created a marker-based image so that when ever the image stored in database is displayed a 3-D image is popped up.
+
