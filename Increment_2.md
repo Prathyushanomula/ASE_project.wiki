@@ -58,3 +58,8 @@ Created an android app that recognizes the basic images and gives out the detail
 We have used Google Tensor Flow object detection API.
 We have also tried implementing AR in unity integrated with vuforia. We created a marker-based image so that when ever the image stored in database is displayed a 3-D image is popped up.
 
+### Design Features:
+
+Wireframes:
+
+
