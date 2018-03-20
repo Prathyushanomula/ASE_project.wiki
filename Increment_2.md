@@ -93,7 +93,14 @@ We deployed the application to android device
 
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/op_6.jpeg)
 
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/op_4.jpeg)
 
+
+### Project Management:
+
+In Increment 2, we have created an android app which recognises the basic images and gives details of that particular image and also tried implementing AR in Unity integrated with Vuforia.
+
+In Increment 3, we would like to connect to the database and integrate all the modules.
 
 
 
