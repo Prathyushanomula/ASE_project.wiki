@@ -38,8 +38,16 @@ When AR is used with the newspaper, a photo in that particular article would be 
 
 This project is an attempt to bring alive our daily news which saves our time. And also it attracts the young people to increase the withering number of readers.
 
+### Project Plan:
+
+ZenHub Board:
+
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/inc2-2.PNG)
 
+Increment 2:
+
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/inc2.PNG)
+
+Project Timelines:
 
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/inc2-1.PNG)
