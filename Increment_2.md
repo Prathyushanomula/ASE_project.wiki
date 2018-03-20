@@ -102,6 +102,14 @@ In Increment 2, we have created an android app which recognises the basic images
 
 In Increment 3, we would like to connect to the database and integrate all the modules.
 
+### References:
+
+http://www.instructables.com/id/Augmented-Reality-Tutorial-Text-Recognition/
+https://www.tensorflow.org/tutorials/
+Android Developers
+Tutorials Point
+
+
 
 
 
