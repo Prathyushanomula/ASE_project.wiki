@@ -1,4 +1,4 @@
-Team 4:
+# Team 4:
 
 Team member 1: Sravya para
 class id:25
@@ -16,10 +16,12 @@ Team meber 4: Reza Sasleen
 Class id :35
 Implementing Tensor flow activity, User stories, use case diagram, documentation.
 
-Introduction:
+# Introduction:
+
 Our project involves building User Interface for Augmented Reality using Unity and Vuforia for mobile devices in order to provide a captivating feature in newspapers. This project creates a bridge between physical and digital worlds.
 
-Project Goal and Objectives : 
+# Project Goal and Objectives:
+ 
 The Augmented Reality is an interesting trait in newspapers that takes readers beyond the printed page which enables people to see a video which is apparently located on the page of a newspaper. All this AR in a newspaper works through image recognition.
 This technology of the digital content adds value to the printed article. Integrating Augmented Reality in to our project expands stories beyond the inches of screen, by digitally adding objects in to our space at real scale.
 When AR is used with the newspaper, a photo in that particular article would be scanned with the camera of a mobile device, then that software identifies the photo and displays the related digital content in that mobile device.
