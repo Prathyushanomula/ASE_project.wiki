@@ -67,3 +67,16 @@ Wireframes:
 Use Case Diagram:
 
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/user_story.PNG)
+
+Use cases:
+
+1.	The app opens the main activity where one can find the camera toggle option and also detect image option.
+2.	User can select either the front camera or the back camera for the detection.
+3.	When selected the detect object option, the object in front of the camera should be scanned and details about the object should be displayed.
+4.	When the scanning is done, the system compares the particular information from the scanned photo with the photo information stored in it with the API till it finds the matching data.
+5.	When the match is found, the device shows the information of that particular photo scanned.
+
+### Test Cases:
+
+
+
