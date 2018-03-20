@@ -4,7 +4,7 @@ Team member 1: Sravya para
 
 class id:25
 
-Contribution: Implementing Tensor flow activity,unity with vuphoria, documentation .
+Contribution: Implementing Tensor flow activity,unity with vuforia, documentation .
 
 Team member 2: Saikumar Karamala
 
