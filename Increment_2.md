@@ -105,8 +105,11 @@ In Increment 3, we would like to connect to the database and integrate all the m
 ### References:
 
 http://www.instructables.com/id/Augmented-Reality-Tutorial-Text-Recognition/
+
 https://www.tensorflow.org/tutorials/
+
 Android Developers
+
 Tutorials Point
 
 
