@@ -91,9 +91,17 @@ Deployment:
 
 We deployed the application to android device
 
+Unity marker based 3-D object:
+
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/op_6.jpeg)
 
+Image recognition:
+
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/op_4.jpeg)
+
+Text recognition:
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%202/Documentation/Text%20recognition.jpeg)
 
 
 ### Project Management:
