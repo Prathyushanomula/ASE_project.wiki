@@ -1,8 +1,12 @@
-Project Increment 3
+##Project Increment 3
+
 Team members: 
 Sravya Para, class id:25
+
 Sai kumar, class id:10
+
 Sree Pratyusha, class id: 27
+
 Sasleen, class id:35
 
 For increment 3, we tried implementing firebase log in and registration in unity and using the  camera  to scan the objects.
