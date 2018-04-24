@@ -1,13 +1,13 @@
 ## Project Increment 3
 
-Team members: 
-Sravya Para, class id:25
+Team member 1: Sravya para, class id:25 Contribution: Implementing firebase login, unity, documentation.
 
-Sai kumar, class id:10
+Team member 2: Sai kumar Karamala ,Class id:10 Contribution: Implementing firebase login in unity, documentation.
 
-Sree Pratyusha, class id: 27
+Team member 3: Sree Prathyusha Nomula ,Class id:22 Contribution: implementing  firebase login in unity, documentation
 
-Sasleen, class id:35
+Team member 4: Reza Sasleen ,Class id :35 implementing  firebase login in unity, documentation.
+
 
 For increment 3, we tried implementing firebase log in and registration in unity and using the  camera  to scan the objects.
 
