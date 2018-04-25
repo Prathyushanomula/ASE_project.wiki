@@ -11,8 +11,23 @@ Team member 4: Reza Sasleen ,Class id :35 implementing  firebase login in unity,
 
 For increment 3, we tried implementing firebase log in and registration in unity also when the image gets detected the related youtube video results displays and the user can select any video to play.
 
+Detecting the object throigh anroid tensor flow:
 
-Registration:
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%203/Documentation/detectobject.png)
+
+once the ibject gets detected, the video results gets displayed.
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%203/Documentation/displayvideoresults.png)
+
+the user can select video to be played among the search results:
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%203/Documentation/playvideobutton.png)
+
+
+![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%203/Documentation/playvideo.png)
+
+
+Registration in unity through firebase:
 
 ![](https://github.com/Prathyushanomula/ASE_project/blob/master/Increment%203/Documentation/registration.PNG)
 
