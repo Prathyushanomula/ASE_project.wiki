@@ -1,15 +1,15 @@
 ## Project Increment 3
 
-Team member 1: Sravya para, class id:25 Contribution: Implementing firebase login, unity, documentation.
+Team member 1: Sravya para, class id:25 Contribution: Implementing firebase login,tensorflow activty, unity, documentation.
 
-Team member 2: Sai kumar Karamala ,Class id:10 Contribution: Implementing firebase login in unity, documentation.
+Team member 2: Sai kumar Karamala ,Class id:10 Contribution: Implementing firebase login in unity,tensorflow activty, documentation.
 
-Team member 3: Sree Prathyusha Nomula ,Class id:22 Contribution: implementing  firebase login in unity, documentation
+Team member 3: Sree Prathyusha Nomula ,Class id:22 Contribution: implementing  firebase login in unity,tensorflow activty, documentation
 
-Team member 4: Reza Sasleen ,Class id :35 implementing  firebase login in unity, documentation.
+Team member 4: Reza Sasleen ,Class id :35 implementing  firebase login in unity,tensorflow activty, documentation.
 
 
-For increment 3, we tried implementing firebase log in and registration in unity and using the  camera  to scan the objects.
+For increment 3, we tried implementing firebase log in and registration in unity also when the image gets detected the related youtube video results displays and the user can select any video to play.
 
 
 Registration:
